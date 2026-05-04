@@ -1,0 +1,5 @@
+AdMob: pub-xxxxxxxxxxxxxxxx
+            
+# Other ad networks can be added here as needed.
+# Example entry:
+# NetworkName: pub-xxxxxxxxxxxxx
